@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.21f1
-CRC: 4187735522
+CRC: 3991058247
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 3c9986aa29c4e4f7d1a6fe73a3116993
+    Hash: e532e60c5c14a8c49ddaa987d93b8cd4
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 366b56017ceef71dc02bd9cde32fe259
+    Hash: 70ac0684834a3a73b0908b54ced214a4
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: aeb163b7f74144e864f54086d0c8be51
+    Hash: 9735767e0a7108bc96258f9b55e54169
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -57,6 +57,8 @@ ClassTypes:
   Script: {fileID: 11500000, guid: 2e097c7f5d8a9442f818471a82852ca5, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 49e2c96bfd1e84836a912882b5e1b2ca, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 364cbdd0e99b648d0ab6698057ac550c, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 4783a88f402364d4ead990e14c0c6163, type: 3}
 - Class: 114
@@ -192,6 +194,10 @@ ClassTypes:
 - Class: 225
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: BowlingParty.Npcs.BlockyRig/Part
+- AssemblyName: Assembly-CSharp
+  ClassName: BowlingParty.Npcs.BlockyRig/Skin
 - AssemblyName: Assembly-CSharp
   ClassName: DebugSwitchData
 - AssemblyName: Assembly-CSharp
