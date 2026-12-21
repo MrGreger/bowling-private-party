@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.21f1
-CRC: 2893460573
+CRC: 4187735522
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: d20954fc5e21faee7fe5c03ff16bf427
+    Hash: 3c9986aa29c4e4f7d1a6fe73a3116993
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 63027f2d655714ef9c80657f1a194665
+    Hash: 366b56017ceef71dc02bd9cde32fe259
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 782c5d63e1d7935dd6eb37c85e27ff3f
+    Hash: aeb163b7f74144e864f54086d0c8be51
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -54,6 +54,8 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: 58f44526fc9764b7594f5745d86d5ffc, type: 3}
 - Class: 114
+  Script: {fileID: 11500000, guid: 2e097c7f5d8a9442f818471a82852ca5, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: 49e2c96bfd1e84836a912882b5e1b2ca, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 4783a88f402364d4ead990e14c0c6163, type: 3}
@@ -89,6 +91,8 @@ ClassTypes:
   Script: {fileID: 11500000, guid: 5d1ff3b9c21e54f938c0d58d1752617a, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 695fc9132d41c0c4c8b22b8f9f5c9172, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 08c745ba0869e45239da830558f205ce, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 8b22336e298bf4cb782ea7aa34067167, type: 3}
 - Class: 114
@@ -258,6 +262,7 @@ Assets:
 - Assets/AssetBundles/Prefabs/UIView/ShopMenuView.prefab
 - Assets/AssetBundles/Prefabs/UIView/BaseAlertWindowView.prefab
 - Assets/AssetBundles/Prefabs/UIView/GameSettingsView.prefab
+- Assets/AssetBundles/Prefabs/UIView/EmoteWheelView.prefab
 - Assets/Shaders/Environment/SH_backgroundCity.shader
 - Assets/Shaders/SH_LightGlow.shader
 - Assets/AssetBundles/Prefabs/UIView/NavigationMenuView.prefab
