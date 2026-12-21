@@ -118,6 +118,22 @@
 
       document.querySelector("#unity-loading-bar").style.display = "block";
 
+      // The page itself may come from the browser cache (GitHub Pages: 10 minutes) after a deploy; build.txt is
+      // read past the cache and names the current build's files, so an old page still starts the new build.
+      fetch("build.txt", { cache: "no-store" })
+        .then((r) => r.ok ? r.json() : null)
+        .catch(() => null)
+        .then((build) => {
+          if (build) {
+            loaderUrl = buildUrl + "/" + build.loader;
+            config.dataUrl = buildUrl + "/" + build.data;
+            config.frameworkUrl = buildUrl + "/" + build.framework;
+            config.codeUrl = buildUrl + "/" + build.code;
+          }
+          startUnity();
+        });
+
+      function startUnity() {
       var script = document.createElement("script");
       script.src = loaderUrl;
       script.onload = () => {
@@ -135,6 +151,7 @@
             };
 
       document.body.appendChild(script);
+      }
 
     </script>
   </body>
